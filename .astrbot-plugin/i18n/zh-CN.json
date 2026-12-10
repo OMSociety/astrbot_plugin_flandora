@@ -1,0 +1,7 @@
+{
+  "metadata": {
+    "display_name": "Flandora 微信个人号适配器",
+    "short_desc": "微信个人号适配器插件，配合 Flandora 桥接器",
+    "desc": "微信个人号适配器插件，配合 Flandora 桥接器（面向微信 PC 客户端的 Windows 桥接程序）"
+  }
+}

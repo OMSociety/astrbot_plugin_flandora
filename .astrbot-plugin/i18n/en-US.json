@@ -1,0 +1,7 @@
+{
+  "metadata": {
+    "display_name": "Flandora WeChat Personal Adapter",
+    "short_desc": "WeChat personal account adapter for the Flandora bridge",
+    "desc": "WeChat personal account adapter for Flandora, a Windows bridge for the WeChat PC client"
+  }
+}

@@ -1,0 +1,14 @@
+name: flandora
+display_name: Flandora 微信个人号适配器
+desc: 微信个人号适配器插件，配合 Flandora 桥接器（面向微信 PC 客户端的 Windows 桥接程序）
+short_desc: 微信个人号适配器插件，配合 Flandora 桥接器
+version: 1.0.0
+author: OMSociety
+repo: https://github.com/OMSociety/astrbot_plugin_flandora
+category: platform_adapter
+links:
+  issues: https://github.com/OMSociety/astrbot_plugin_flandora/issues
+tags:
+  - 微信
+  - 个人号
+  - 个人微信
