@@ -26,7 +26,7 @@ CONFIG_METADATA = {
     "ws_reverse_port": {
         "description": "反向 WebSocket 监听端口",
         "type": "int",
-        "hint": "Flandora 的 ws_client 入口连接 ws://<本机地址>:7999/ws。",
+        "hint": "Flandora 的 ws_client 入口填写 ws://<AstrBot 地址>:<此端口>/ws。",
     },
     "ws_reverse_token": {
         "description": "反向 WebSocket 访问令牌",
@@ -47,7 +47,7 @@ ADAPTER_I18N_RESOURCES = {
         },
         "ws_reverse_port": {
             "description": "反向 WebSocket 监听端口",
-            "hint": "Flandora 的 ws_client 入口连接 ws://<本机地址>:7999/ws。",
+            "hint": "Flandora 的 ws_client 入口填写 ws://<AstrBot 地址>:<此端口>/ws。",
         },
         "ws_reverse_token": {
             "description": "反向 WebSocket 访问令牌",
@@ -64,7 +64,7 @@ ADAPTER_I18N_RESOURCES = {
         },
         "ws_reverse_port": {
             "description": "Reverse WebSocket listen port",
-            "hint": "Flandora's ws_client entry connects to ws://<host>:7999/ws.",
+            "hint": "Set Flandora's ws_client URL to ws://<AstrBot host>:<this port>/ws.",
         },
         "ws_reverse_token": {
             "description": "Reverse WebSocket access token",

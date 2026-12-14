@@ -7,7 +7,7 @@
 <p align="center">AstrBot 平台适配器插件，配合 Flandora 微信桥接器使用</p>
 
 <p align="center">
-  <a href="https://github.com/OMSociety/astrbot_plugin_flandora/tags"><img src="https://img.shields.io/github/v/tag/OMSociety/astrbot_plugin_flandora?label=version&color=07C160" alt="版本"></a>
+  <a href="https://github.com/OMSociety/astrbot_plugin_flandora/releases"><img src="https://img.shields.io/github/v/tag/OMSociety/astrbot_plugin_flandora?label=version&color=07C160" alt="版本"></a>
   <a href="https://github.com/AstrBotDevs/AstrBot"><img src="https://img.shields.io/badge/AstrBot-4.30.3+-4B8BBE" alt="AstrBot"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/OMSociety/astrbot_plugin_flandora?color=07C160" alt="License"></a>
   <a href="https://github.com/OMSociety/astrbot_plugin_flandora/stargazers"><img src="https://img.shields.io/github/stars/OMSociety/astrbot_plugin_flandora?color=07C160" alt="Stars"></a>
@@ -29,14 +29,14 @@
 | 前置 | 要求 |
 | --- | --- |
 | AstrBot | 4.30.3 及以上 |
-| Flandora | Windows 10/11，安装桥接器并完成微信接入 |
+| Flandora | 1.3.0 及以上，在 Windows 10/11 上完成微信接入 |
 | 连接方式 | Flandora 的 `ws_client` → AstrBot 的反向 WebSocket 服务端 |
 | 默认地址 | `ws://127.0.0.1:7999/ws` |
 | 消息格式 | `ob_message_format` 保持 `array` |
 
 ### 1. 准备 Flandora 并安装插件
 
-先从 [Flandora Releases](https://github.com/OMSociety/Flandora/releases) 安装桥接器，在面板里完成微信登录和取钥向导。
+从 [Flandora Releases](https://github.com/OMSociety/Flandora/releases) 安装或升级桥接器，在面板的“接入向导”中完成基础配置。需要接收图片时，再完成图片配置。
 
 然后在 AstrBot 的插件安装页通过仓库地址安装，按提示重载插件；本插件没有插件级配置项。
 
@@ -52,23 +52,22 @@ https://github.com/OMSociety/astrbot_plugin_flandora
 | --- | --- | --- |
 | 平台 ID | `flandora` | 消息事件中的平台名固定为 `flandora` |
 | 反向 WebSocket 主机 | `127.0.0.1` | AstrBot 的监听地址 |
-| 反向 WebSocket 端口 | `7999` | 选择未被占用的端口 |
+| 反向 WebSocket 端口 | `7999` | 与 Flandora 反向 WS 入口 URL 中的端口一致 |
 | 反向 WebSocket 令牌 | 空 | 与 Flandora 节点的 `access_token` 一致 |
-
-启用平台。AstrBot 现在开始等待 Flandora 连接。
 
 ### 3. 配置 Flandora 节点
 
-打开 Flandora 面板的“节点配置”，新增一条**反向 WS**入口：
+打开 Flandora 面板的“节点配置”，在“反向 WS”下新增并启用一个入口：
 
 | 配置项 | 填写值 |
 | --- | --- |
 | `type` | `ws_client` |
-| `url` | `ws://127.0.0.1:7999/ws` |
-| `role` | `universal` |
+| `url` | `ws://127.0.0.1:7999/ws`（端口与 AstrBot 一致，保留 `/ws`） |
+| `role` | 接收动作并推送事件（`universal`） |
+| `message_format` | 消息段数组（`array`） |
 | `access_token` | 与 AstrBot 平台令牌完全一致；不校验时两边都留空 |
 
-> **提示**：不要填成 `ws_server`。这里由 AstrBot 监听端口，Flandora 主动连接 AstrBot；`/ws` 路径也不能省略。
+在弹窗中点击“更新草稿”，核对附件目录、通用设置和所有入口后，点击“节点配置”页的“保存”。然后回到 AstrBot 启用平台。
 
 ### 4. 验证接入
 
@@ -104,6 +103,8 @@ Flandora 管理面板继续独立使用，默认地址为 `http://127.0.0.1:4950
 ## 已知限制
 
 - 创建机器人列表可能显示稳定平台 ID `flandora`；中文“微信个人号”显示名需要宿主前端支持，插件不会通过重复注册来绕过。
+- 最近会话、历史翻页和聊天记录卡片展开是 Flandora 的按需查询能力，本插件不会自动读取这些内容。
+- 发送确认只表示 Flandora 在本机微信中确认了发送，不是对方的送达回执。结果不明时，先核对微信会话再决定是否重发。
 - 消息类型与限制由 Flandora 和 AstrBot 原生适配器共同决定，详见 Flandora 的[协议说明](https://github.com/OMSociety/Flandora/blob/main/docs/protocol.md)、[AstrBot 接入指南](https://github.com/OMSociety/Flandora/blob/main/docs/astrbot.md)与[已知限制](https://github.com/OMSociety/Flandora/blob/main/docs/limitations.md)。
 
 ## 文档
