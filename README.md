@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/OMSociety/astrbot_plugin_flandora/releases"><img src="https://img.shields.io/github/v/tag/OMSociety/astrbot_plugin_flandora?label=version&color=07C160" alt="版本"></a>
   <a href="https://github.com/AstrBotDevs/AstrBot"><img src="https://img.shields.io/badge/AstrBot-4.30.3+-4B8BBE" alt="AstrBot"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/OMSociety/astrbot_plugin_flandora?color=07C160" alt="License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT--NA-07C160" alt="License: MIT-NA"></a>
   <a href="https://github.com/OMSociety/astrbot_plugin_flandora/stargazers"><img src="https://img.shields.io/github/stars/OMSociety/astrbot_plugin_flandora?color=07C160" alt="Stars"></a>
   <a href="https://github.com/OMSociety/astrbot_plugin_flandora/issues"><img src="https://img.shields.io/github/issues/OMSociety/astrbot_plugin_flandora?color=07C160" alt="Issues"></a>
 </p>
@@ -122,7 +122,7 @@ Flandora 管理面板继续独立使用，默认地址为 `http://127.0.0.1:4950
 
 请只接入自己有权使用的微信账号。微信 PC 客户端自动化存在账号限制或封禁风险，且可能受微信版本变化影响；使用风险由使用者自行承担，详见 [Flandora 使用边界](https://github.com/OMSociety/Flandora#使用边界与许可)。
 
-本插件使用 [MIT](LICENSE) 许可证，不隶属于腾讯 / 微信或 AstrBot 官方。
+本插件使用 [MIT-NA（MIT No Anthropic）许可证](LICENSE)，不隶属于腾讯 / 微信或 AstrBot 官方。
 
 ## 鸣谢与致谢
 
