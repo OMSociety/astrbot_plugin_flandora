@@ -118,14 +118,14 @@ Flandora 管理面板继续独立使用，默认地址为 `http://127.0.0.1:4950
 | 暂不支持或受限的微信能力 | [Flandora 已知限制](https://github.com/OMSociety/Flandora/blob/main/docs/limitations.md) |
 | 插件图标来源与第三方许可 | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
 
-## 使用边界与许可
+<a id="使用边界与许可"></a>
+
+## 使用边界
 
 请只接入自己有权使用的微信账号。微信 PC 客户端自动化存在账号限制或封禁风险，且可能受微信版本变化影响；使用风险由使用者自行承担，详见 [Flandora 使用边界](https://github.com/OMSociety/Flandora#使用边界与许可)。
 
-本插件使用 [MIT-NA（MIT No Anthropic）许可证](LICENSE)，不隶属于腾讯 / 微信或 AstrBot 官方。
+本插件不隶属于腾讯、微信或 AstrBot 官方。
 
-## 鸣谢与致谢
+## 许可证与致谢
 
-- [Flandora](https://github.com/OMSociety/Flandora)：面向微信 PC 客户端的 Windows 桥接程序
-- [AstrBot](https://github.com/AstrBotDevs/AstrBot)：提供平台适配器与 OneBot v11 消息处理链
-- [OneBot v11](https://github.com/botuniverse/onebot-11)：事件与动作遵循的协议规范
+本项目由 [OMSociety](https://github.com/OMSociety) 维护，采用 [MIT-NA](LICENSE) 许可。第三方内容按各自许可使用。详见[来源与致谢](NOTICE.md)。
